@@ -30,24 +30,3 @@ npm install
 npm run dev       # geliştirme: http://localhost:5173
 npm run build     # üretim derlemesi -> dist/
 ```
-
-## GitHub'a Yükleme
-```bash
-git init
-git add .
-git commit -m "İlk commit: React TODO uygulaması"
-git branch -M main
-git remote add origin https://github.com/KULLANICI_ADIN/js-todo-projesi.git
-git push -u origin main
-```
-(Önce GitHub'da **public** bir repo oluştur.)
-
-## Netlify ile Yayına Alma
-1. [netlify.com](https://netlify.com) → **Add new site → Import from Git** ile repoyu seç.
-2. Ayarlar `netlify.toml` içinde hazır (build: `npm run build`, publish: `dist`).
-3. **Deploy** de; çıkan linki proje teslim formunda paylaş.
-
-## Ekran Görüntüsü
-`npm run dev` ile uygulamayı aç, ekran görüntüsünü al ve `screenshot.png` adıyla proje köküne ekle:
-
-![Ekran görüntüsü](./screenshot.png)
