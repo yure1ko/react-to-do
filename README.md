@@ -1,4 +1,4 @@
-# Görev Listesi — React TODO Uygulaması
+# Görev Listesi - React TODO Uygulaması
 
 Web Geliştirme; JavaScript proje yönergesi kapsamında hazırlanmış, **React + Vite** tabanlı TODO uygulamasıdır.
 Veriler tarayıcının **LocalStorage** alanında saklanır.
