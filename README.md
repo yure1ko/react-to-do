@@ -30,3 +30,5 @@ npm install
 npm run dev       # geliştirme: http://localhost:5173
 npm run build     # üretim derlemesi -> dist/
 ```
+## Netlify Yayını
+https://react-to-do-59z9.netlify.app/
